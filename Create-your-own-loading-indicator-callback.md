@@ -1,6 +1,6 @@
 Here is an example (requires Hype DocumentLoaderInfo 1.2+) to implement your own loader (don't need to enable it in Hype, even better leave the "Loading indicator" setting off in the IDE saving you some kilobytes):
 
-```javascript
+```html
 <!-- please use local copy (no hotlinking in production, testing is okay)  -->
 <script src="https://playground.maxziebell.de/Hype/DocumentLoader/HypeDocumentLoader.min.js"></script>
 <script>
