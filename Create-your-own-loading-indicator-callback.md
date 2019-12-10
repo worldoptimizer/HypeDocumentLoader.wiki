@@ -1,6 +1,6 @@
 Here is an example (requires Hype DocumentLoaderInfo 1.2+) to implement your own loader (don't need to enable it in Hype, even better leave the "Loading indicator" setting off in the IDE saving you some kilobytes):
 
-```
+```javascript
 <!-- please use local copy (no hotlinking in production, testing is okay)  -->
 <script src="https://playground.maxziebell.de/Hype/DocumentLoader/HypeDocumentLoader.min.js"></script>
 <script>
@@ -23,7 +23,7 @@ Here is an example (requires Hype DocumentLoaderInfo 1.2+) to implement your own
 ```
 
 As a reference here is the function Hype usually defines at that point giving you the know little grey rounded notification with the label "Loading". All the following code is actually hard coded into the export Hype makes so disabling "Loading indicator" and doing your own can even save you some kilobytes.
-```
+```javascript
 function (shouldShow, mainContentContainer) {
 	var loadingPageID = mainContentContainer.id + "_loading";
 	var loadingDiv = document.getElementById(loadingPageID);
