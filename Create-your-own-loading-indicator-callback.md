@@ -5,7 +5,7 @@ Here is an example (requires Hype DocumentLoaderInfo 1.2+) to implement your own
 <script src="https://cdn.jsdelivr.net/gh/worldoptimizer/HypeDocumentLoader/HypeDocumentLoader.min.js"></script>
 <script>
     //set the Hype build your using
-    HypeDocumentLoader.setBuild('660');
+    HypeDocumentLoader.setBuild('720');
     
     function documentData(hypeDocument, element, event){
         // create your own loading screen display (remeber
