@@ -2,5 +2,5 @@ In this Wiki I'll be adding code examples on how to use the extension. Also, mak
 
 ## Code Examples
 
-[[Create your own document loading indicator|loading-indicator]]
+[[Create your own loading indicator callback]]
 
