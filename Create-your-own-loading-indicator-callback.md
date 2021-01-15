@@ -2,7 +2,7 @@ Here is an example (requires Hype DocumentLoaderInfo 1.2+) to implement your own
 
 ```html
 <!-- please use local copy (no hotlinking in production, testing is okay)  -->
-<script src="https://playground.maxziebell.de/Hype/DocumentLoader/HypeDocumentLoader.min.js"></script>
+<script src="https://cdn.jsdelivr.net/gh/worldoptimizer/HypeDocumentLoader/HypeDocumentLoader.min.js"></script>
 <script>
     //set the Hype build your using
     HypeDocumentLoader.setBuild('660');
