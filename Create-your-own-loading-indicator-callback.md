@@ -4,7 +4,7 @@ Here is an example (requires Hype DocumentLoaderInfo 1.2+) to implement your own
 <!-- please use local copy (no hotlinking in production, testing is okay)  -->
 <script src="https://cdn.jsdelivr.net/gh/worldoptimizer/HypeDocumentLoader/HypeDocumentLoader.min.js"></script>
 <script>
-    //set the Hype build your using (find under on Hype --> About)
+    //set the Hype build your using (find under Hype > About)
     HypeDocumentLoader.setBuild('720');
     
     function documentData(hypeDocument, element, event){
